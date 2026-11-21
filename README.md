@@ -80,10 +80,3 @@ L'application charge les données de statistiques enregistrées dans le navigate
 ## 📌 Notes
 
 Ce projet est pensé comme un hub personnel gaming, avec une logique simple de récupération des scores et de présentation de l'expérience de jeu.
-
-
-### ⚙️ Idées
-
-L'or total et les billes pour pacman seront convertie en crédits pour acheter des items exclus
-
-
