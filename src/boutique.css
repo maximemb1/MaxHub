@@ -141,17 +141,17 @@
   text-transform: uppercase;
 }
 
-.product-art-pac-man {
+.product-art-jaune {
   color: #f1ff70;
   background: radial-gradient(circle at center, #5c5d20, #101c33 72%);
 }
 
-.product-art-prism {
+.product-art-rose {
   color: #d297ff;
   background: radial-gradient(circle at center, #53356e, #101c33 72%);
 }
 
-.product-art-pixel {
+.product-art-vert {
   color: #7dffa9;
   background: radial-gradient(circle at center, #205d4b, #101c33 72%);
 }
