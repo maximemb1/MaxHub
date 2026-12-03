@@ -43,7 +43,6 @@ const calculCreditsDispo = () => {
   const dataSave = loadSave();
   const creditsRestants = creditsTotal - dataSave.credits_depenses;
 
-  console.log(creditsRestants)
   return Math.max(0, creditsRestants);
 }
 

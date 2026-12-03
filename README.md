@@ -60,16 +60,20 @@ npx vite
 ```text
 MaxHub/
 ├── index.html
+├── boutique.html
 ├── package.json
 ├── vite.config.js
 ├── src/
 │   ├── AppM.jsx
 │   ├── AppM.css
+│   ├── boutique.jsx
+│   ├── boutique.css
 │   ├── main.jsx
-│   ├── utils.jsx
+│   ├── utils.js
+│   ├── storage.js
 │   ├── jeux.jsx
 │   ├── stats.jsx
-│   └── assets/
+│   └── index.css
 └── README.md
 ```
 

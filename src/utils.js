@@ -18,10 +18,6 @@ export const get_stats = () => {
         const stats_snake = save_snake ? JSON.parse(save_snake) : null;
         const stats_pm = save_pm ? JSON.parse(save_pm) : null;
 
-<<<<<<< HEAD:src/utils.js
-=======
-        console.log(stats_snake.stats?.partie_jouees)
->>>>>>> 7fa4143c6caa6bf6e477b667136d621f4a74530d:src/utils.jsx
         return {
             cb: stats_cb ?? 0,
             snake: stats_snake ?? 0,

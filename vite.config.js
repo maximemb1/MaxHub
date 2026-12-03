@@ -5,4 +5,12 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   plugins: [react()],
   base: "/MaxHub/",
+  build: {
+    rollupOptions: {
+      input: {
+        main: 'index.html',
+        boutique: 'boutique.html',
+      },
+    },
+  },
 })

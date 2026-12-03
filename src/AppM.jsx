@@ -47,11 +47,7 @@ function AppM() {
             <nav className="main-nav" aria-label="Navigation principale">
                 <a href="#stats">STATS</a>
                 <a href="#jeux">JEUX DISPONIBLES</a>
-<<<<<<< HEAD
-                <a href="/boutique.html" className="nav-cta">BOUTIQUE<span>↗</span></a>
-=======
-                <a href="#./boutique.html" className="nav-cta">BOUTIQUE<span>↗</span></a>
->>>>>>> 7fa4143c6caa6bf6e477b667136d621f4a74530d
+                <a href="./boutique.html" className="nav-cta">BOUTIQUE<span>↗</span></a>
             </nav>
         </header>
 
