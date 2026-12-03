@@ -1,6 +1,7 @@
+import "./index.css";
 import "./AppM.css";
 import React, { useState, useEffect } from 'react';
-import { jeux, get_stats } from "./utils";
+import { jeux, get_stats } from "./utils.js";
 import { CardStats, CardCB, CardSnake, CardPM } from "./stats";
 import { CardJeux } from "./jeux";
 
@@ -46,7 +47,7 @@ function AppM() {
             <nav className="main-nav" aria-label="Navigation principale">
                 <a href="#stats">STATS</a>
                 <a href="#jeux">JEUX DISPONIBLES</a>
-                <a href="#./boutique.html" className="nav-cta">BOUTIQUE<span>↗</span></a>
+                <a href="/boutique.html" className="nav-cta">BOUTIQUE<span>↗</span></a>
             </nav>
         </header>
 
