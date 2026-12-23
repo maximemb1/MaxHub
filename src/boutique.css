@@ -145,6 +145,10 @@
   color: #f1ff70;
   background: radial-gradient(circle at center, #5c5d20, #101c33 72%);
 }
+.product-art-dore{
+  color: rgb(255, 236, 128);
+  background: radial-gradient(circle at center, rgba(116, 114, 35, 0.906), #101c33 72%);
+}
 
 .product-art-rose {
   color: #d297ff;
@@ -154,6 +158,14 @@
 .product-art-vert {
   color: #7dffa9;
   background: radial-gradient(circle at center, #205d4b, #101c33 72%);
+}
+.product-art-rouge {
+  color: #ff7d7d;
+  background: radial-gradient(circle at center, #5d2020, #101c33 72%);
+}
+.product-art-orange {
+  color: #ff9a42;
+  background: radial-gradient(circle at center, #715612, #101c33 72%);
 }
 
 .product-info {

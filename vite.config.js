@@ -5,6 +5,11 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   plugins: [react()],
   base: "/MaxHub/",
+  server: {
+    hmr: {
+      clientPort: 8080,
+    },
+  },
   build: {
     rollupOptions: {
       input: {

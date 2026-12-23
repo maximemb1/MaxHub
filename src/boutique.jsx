@@ -6,7 +6,7 @@ import './index.css'
 import './AppM.css'
 import './boutique.css'
 
-/* symbole: ⁜ ◌ ◷ ◯ ⩶ ⩵ ▦ */
+/* symbole: ⁜ ◌ ◷ ◯ 〰 ⩶ ⩵ ▦  ⁂*/
 
 const articles = [
   {
@@ -15,7 +15,7 @@ const articles = [
     name: 'Balle pac-man',
     game: 'Casse-Brique',
     description: 'Une balle qui va manger des briques.',
-    price: 150,
+    price: 200,
     symbol: '◯',
     style: 'jaune',
   },
@@ -24,9 +24,63 @@ const articles = [
     name: 'Raqquette snake',
     game: 'Casse-Brique',
     description: 'Une raquette sssuper ssstylé.',
-    price: 180,
+    price: 220,
     symbol: '〰',
     style: 'vert',
+  },
+  {
+    id: 'choix-couleur',
+    name: 'Choisis la couleur',
+    game: 'Casse-brique',
+    description: 'Un nouveau thèmes à ton goût.',
+    price: 300,
+    symbol: '⁜',
+    style: 'rose',
+  },
+  {
+    id: 'couronne',
+    name: 'Couronne',
+    game: 'Snake',
+    description: 'Un nouveau roi est né.',
+    price: 180,
+    symbol: '◌',
+    style: 'dore',
+  },
+  {
+    id: 'bonnet-noel',
+    name: 'Bonnet de Noël',
+    game: 'Snake',
+    description: 'Un couvre chef pour les fêtes.',
+    price: 220,
+    symbol: '⁂',
+    style: 'rouge',
+  },
+  {
+    id: 'chapeau-sorciere',
+    name: 'Chapeau de Sorcière',
+    game: 'Snake',
+    description: 'This is Halloween.',
+    price: 180,
+    symbol: '⨺',
+    style: 'orange',
+  },
+  {
+    id: 'mapMH',
+    name: 'Map Pac-Man',
+    game: 'PacMan',
+    description: 'Une nouvel map rien que pour toi.',
+    price: 210,
+    symbol: '▦',
+    style: 'vert',
+  },
+  {
+    id: 'fantome-halloween',
+    name: "Skin d'halloween",
+    game: 'PacMan',
+    description: 'Les fantômes fêtent halloween eux aussi.',
+    price: 210,
+    symbol: '⁜',
+    style: 'rose',
   },
 ]
 
@@ -46,9 +100,9 @@ const calculCreditsDispo = () => {
   return Math.max(0, creditsRestants);
 }
 
-const alreadyBuy = (id) => {
+const alreadyBuy = (article) => {
   const data = loadSave();
-  return data.items_debloques.includes(id);
+  return data.items_debloques?.[article.game.toLocaleLowerCase()].includes(article.id);
 }
 
 
@@ -81,7 +135,7 @@ function Boutique() {
   const payer = () => {
     const data = loadSave();
     const achats = panier.filter((articleId) => {
-      if (alreadyBuy(articleId)) {
+      if (alreadyBuy(articles.find((item) => item.id === articleId))) {
         showMessage("erreur", `Tu as déjà acheté ${panier.length <= 1 ? 'cet' : `ces ${panier.length}`} article${panier.length > 1 ? 's':''} !`);
         return false
       }
@@ -103,7 +157,13 @@ function Boutique() {
       return ;
     }
 
-    achats.forEach((articleId) => data.items_debloques.push(articleId))
+    achats.forEach((articleId) => {
+      const article = articles.find((item) => item.id === articleId);
+      if (!data.items_debloques?.[article.game.toLocaleLowerCase()]) {
+        data.items_debloques[article.game.toLocaleLowerCase()] = [];
+      }
+      data.items_debloques?.[article.game.toLocaleLowerCase()].push(article.id);
+    });
 
     data.credits_depenses += totalAchat
 

@@ -13,7 +13,7 @@ export function CardStats({titre, content}) {
 export function CardCB({stats}){
     return (
         <div className="stat">
-            <p>Meilleur score : {stats?.meilleur_score?.base ?? 0} </p>
+            <p>Meilleur score : {Math.max(stats?.meilleur_score?.base, stats?.meilleur_score?.infini, stats?.meilleur_score?.detente, stats?.meilleur_score?.boss) ?? 0} </p>
             <p>Briques cassées : {stats?.stats?.briques_casse ?? 0}</p>
             <p>Or obetenu : {stats?.stats?.or_ttl ?? 0}</p>
             <p>Parties jouées : {stats?.stats?.parties_jouees ?? 0}</p>
